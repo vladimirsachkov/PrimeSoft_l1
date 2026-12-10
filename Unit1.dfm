@@ -10,6 +10,7 @@ object Form1: TForm1
   Font.Height = -12
   Font.Name = 'Segoe UI'
   Font.Style = []
+  OnShow = FormShow
   TextHeight = 15
   object Button1: TButton
     Left = 8
@@ -24,7 +25,7 @@ object Form1: TForm1
     Left = 191
     Top = 17
     Width = 137
-    Height = 24
+    Height = 23
     TabOrder = 1
     Text = 'Edit1'
   end
